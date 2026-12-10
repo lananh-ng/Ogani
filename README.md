@@ -39,6 +39,7 @@ vào hệ quản trị cơ sở dữ liệu để tạo cấu trúc bảng và d
 
 3. Chạy ứng dụng
 Có thể chạy dự án theo một trong hai cách sau:
+
 Cách 1: Chạy từ IDE
 Mở project bằng IntelliJ IDEA hoặc Eclipse, sau đó chạy class:
 DemoApplication
@@ -64,10 +65,12 @@ Backend
 - Spring Security
 - Spring Data JPA
 - Maven
+
 Frontend
 - Angular
 - PrimeNG
 - HTML/CSS
 - TypeScript
+
 Database
 - MySQL
