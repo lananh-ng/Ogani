@@ -18,19 +18,10 @@ Mở file:
 application.properties
 
 Cập nhật các thông tin kết nối cơ sở dữ liệu:
-spring.datasource.username=DB_USERNAME
-spring.datasource.password=DB_PASSWORD
-spring.datasource.url=jdbc:DB_TYPE://DB_HOST/DB_NAME
-server.port=PORT
-
-Trong đó:
-Thuộc tính	Mô tả
-DB_USERNAME	Tên đăng nhập cơ sở dữ liệu
-DB_PASSWORD	Mật khẩu cơ sở dữ liệu
-DB_TYPE	Loại cơ sở dữ liệu (MySQL, PostgreSQL,...)
-DB_HOST	Địa chỉ máy chủ cơ sở dữ liệu
-DB_NAME	Tên cơ sở dữ liệu
-PORT	Cổng chạy ứng dụng
+- spring.datasource.username=DB_USERNAME
+- spring.datasource.password=DB_PASSWORD
+- spring.datasource.url=jdbc:DB_TYPE://DB_HOST/DB_NAME
+- server.port=PORT
 
 2. Khởi tạo cơ sở dữ liệu
 Import file:
