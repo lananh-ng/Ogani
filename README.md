@@ -14,7 +14,8 @@ Dự án được phát triển nhằm mục đích học tập, nghiên cứu v
 
 ⚙️ Hướng dẫn cài đặt và chạy dự án
 1. Cấu hình cơ sở dữ liệu
-Mở file:
+
+Mở file: 
 application.properties
 
 Cập nhật các thông tin kết nối cơ sở dữ liệu:
