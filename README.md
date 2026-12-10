@@ -48,21 +48,3 @@ Quản trị viên (Admin)
 Email: admin@gmail.com
 
 Mật khẩu: 123456
-
-🛠 Công nghệ sử dụng
-
-Backend
-- Java
-- Spring Boot
-- Spring Security
-- Spring Data JPA
-- Maven
-
-Frontend
-- Angular
-- PrimeNG
-- HTML/CSS
-- TypeScript
-
-Database
-- MySQL
