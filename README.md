@@ -44,12 +44,12 @@ mvn spring-boot:run
 Sau khi import dữ liệu mẫu, có thể đăng nhập bằng tài khoản quản trị sau:
 
 Quản trị viên (Admin)
+
 Email: admin@gmail.com
+
 Mật khẩu: 123456
 
 🛠 Công nghệ sử dụng
-
-Dự án được xây dựng bằng các công nghệ sau:
 
 Backend
 - Java
